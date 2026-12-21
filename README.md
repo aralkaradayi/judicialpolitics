@@ -1,6 +1,3 @@
-# judicialpolitics
-
-
 # Between Strasbourg and Geneva: Enforcement Credibility and Trade Union Forum Choice
 
 ## Overview
