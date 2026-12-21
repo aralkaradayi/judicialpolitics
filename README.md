@@ -41,5 +41,3 @@ The scripts generate the tables and figures reported in the paper.
 ## Notes
 
 The processed dataset is provided to facilitate replication. Users should consult the relevant source repositories and documentation for information on the original datasets and their respective access and reuse conditions.
-
-The processed dataset is provided to facilitate replication. Users should consult the relevant source repositories and documentation for information on the original datasets and their respective access and reuse conditions.
